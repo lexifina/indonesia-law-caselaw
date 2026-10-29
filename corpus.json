@@ -1,0 +1,11 @@
+{
+  "path": "indonesia/national/caselaw",
+  "name": "Indonesia: case law",
+  "language": "id",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "id/national/caselaw",
+  "coverage": "2,223 decisions of the Mahkamah Konstitusi and 422 of the Mahkamah Agung, one file and one commit each, dated the day each was pronounced",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
